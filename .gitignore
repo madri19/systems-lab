@@ -1,0 +1,15 @@
+build/
+bin/
+out/
+
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+*.dylib
+
+.vscode/
+.DS_Store
